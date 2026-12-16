@@ -14,7 +14,7 @@ Computer Science graduate (B.S., University of Texas at El Paso, December 2024, 
 Check out my [QA portfolio](https://github.com/kkocian7/qa-portfolio).
 
 ## Contact
-- LinkedIn: [add your full LinkedIn URL here]
+- LinkedIn: www.linkedin.com/in/kimberlykocian7
 - Email: kkocian7@gmail.com
 
 <!--
